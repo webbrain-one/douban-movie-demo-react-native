@@ -1,3 +1,5 @@
+
+
 # 豆瓣电影Demo
 
 > - 该APP是以React-Native官方文档中的案例[Movies app](http://reactnative.cn/docs/0.37/sample-application-movies.html)为蓝本编写的
@@ -7,6 +9,12 @@
 ![豆瓣电影Demo part1](https://user-images.githubusercontent.com/24715477/48671952-6ea26f80-eb6a-11e8-9cf2-d5f1a7540f48.gif)
 
 ![豆瓣电影Demo part2](https://user-images.githubusercontent.com/24715477/48671945-5894af00-eb6a-11e8-83ae-e8da11c87f93.gif)
+
+## 安装运行
+```bash
+npm install
+react-native run-android
+```
 
 ## 修改内容
 - 加入了ScrollView
